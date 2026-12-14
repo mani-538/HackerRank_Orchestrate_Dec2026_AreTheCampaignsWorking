@@ -1,0 +1,2 @@
+# Third-party dependencies used by code/
+Pillow>=10.0.0
